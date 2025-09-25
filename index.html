@@ -1,14 +1,42 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="/src/style.css" rel="stylesheet">
-</head>
-<body>
-  <h1 class="text-3xl font-bold underline">
-    Hello world!
-  </h1>
- 
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/style.css" rel="stylesheet" />
+  </head>
+  <body class="bg-[url('/public/2.jpg')] bg-cover">
+    
+    <!-- Nav Bar -->
+    
+    <nav class="py-[24px] border-2 border-white">
+      <div
+        class="navContainer mx-[25.5px] px-[16px] flex items-start justify-between border-red-600"
+      >
+        <div class="logo flex p-4 text-2xl text-white font-bold border-white">
+          <h1>Crypto</h1>
+          <span class="text-[#9B87F5]">Flow</span>
+        </div>
+        <ul class="flex text-1xl text-[#D1D5DB] gap-x-8 flex-none">
+          <li class="   "><a href="">Features</a></li>
+          <li class="  "><a href="">How it works</a></li>
+          <li class="  "><a href="">Testimonials</a></li>
+          <li class="  "><a href="">Pricing</a></li>
+          <li class=" "><a href="">FAQ</a></li>
+        </ul>
+        <div class="navBtn text-sm flex-none flex gap-2">
+          <button
+            class="hover:bg-[#242124] hover:rounded-2xl py-3 px-4 text-[#D1D5DB]"
+          >
+            Login
+          </button>
+          <button
+            class="hover:bg-[#6e59a5] rounded-2xl py-3 px-4 text-[#FFFFFF] bg-[#9B87F5]"
+          >
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </nav>
+  </body>
 </html>
