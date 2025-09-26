@@ -4,39 +4,80 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="/src/style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
   </head>
-  <body class="bg-[url('/public/2.jpg')] bg-cover">
-    
+  <body class="bg-[url('/2.jpg')] bg-cover">
     <!-- Nav Bar -->
-    
-    <nav class="py-[24px] border-2 border-white">
+
+    <nav class="py-[24px]">
       <div
-        class="navContainer mx-[25.5px] px-[16px] flex items-start justify-between border-red-600"
+        class="navContainer sm:mx-[61.5px] md:mx-[10.5px] lg:mx-[25.5px] px-[16px] flex lg:items-start justify-between"
       >
-        <div class="logo flex p-4 text-2xl text-white font-bold border-white">
+        <div class="logo flex p-4 text-2xl text-white font-bold">
           <h1>Crypto</h1>
           <span class="text-[#9B87F5]">Flow</span>
         </div>
-        <ul class="flex text-1xl text-[#D1D5DB] gap-x-8 flex-none">
-          <li class="   "><a href="">Features</a></li>
-          <li class="  "><a href="">How it works</a></li>
-          <li class="  "><a href="">Testimonials</a></li>
-          <li class="  "><a href="">Pricing</a></li>
-          <li class=" "><a href="">FAQ</a></li>
+        <ul class="hidden lg:flex text-1xl text-[#D1D5DB]  gap-x-8 flex-none">
+          <li class="hover:text-white "><a href="">Features</a></li>
+          <li class="hover:text-white "><a href="">How it works</a></li>
+          <li class="hover:text-white "><a href="">Testimonials</a></li>
+          <li class="hover:text-white "><a href="">Pricing</a></li>
+          <li class="hover:text-white "><a href="">FAQ</a></li>
         </ul>
-        <div class="navBtn text-sm flex-none flex gap-2">
+        <div class="navBtn hidden text-sm flex-none lg:flex gap-2">
           <button
-            class="hover:bg-[#242124] hover:rounded-2xl py-3 px-4 text-[#D1D5DB]"
+            class="hover:bg-[#242124] hover:rounded-2xl py-3 px-4 text-[#D1D5DB] hover:cursor-pointer"
           >
             Login
           </button>
           <button
-            class="hover:bg-[#6e59a5] rounded-2xl py-3 px-4 text-[#FFFFFF] bg-[#9B87F5]"
+            class="hover:bg-[#6e59a5] rounded-2xl py-3 px-4 text-[#FFFFFF] bg-[#9B87F5] hover:cursor-pointer"
           >
             Buy Now
           </button>
         </div>
+
+        <!-- md screen menu -->
+        <button id="menu" class="lg:hidden">
+          <i class="fa-solid fa-bars text-white"></i>
+        </button>
+        <button id="togglemenu" class="lg:hidden hidden">
+          <i class="fa-solid fa-xmark text-white"></i>
+        </button>
+      </div>
+      <!-- --------------------------------------------------- -->
+      <div
+        id="smallerScreenNavBar"
+        class="hidden rounded-lg shadow-lg lg:hidden bg-[#000304] border-amber-400 text-[#D1D5DB]   px-6 py-4 mx-[10.5px] text-base sm:mx-[61.5px] mix-blend-plus-lighter"
+      >
+        <ul>
+          <li class="py-2 hover:text-white"><a href="">Features</a></li>
+          <li class="py-2 hover:text-white"><a href="">How it works</a></li>
+          <li class="py-2 hover:text-white"><a href="">Testimonials</a></li>
+          <li class="py-2 hover:text-white"><a href="">Pricing</a></li>
+          <li class="py-2 hover:text-white"><a href="">FAQ</a></li>
+          <li class="pt-4 hover:text-white my-4 flex flex-col">
+            <button
+              class="hover:bg-[#100c08] rounded-2xl text-left px-4 py-2 hover:cursor-pointer"
+            >
+              Login
+            </button>
+            <button
+              class="bg-[#9B87F5] rounded-2xl px-4 py-2 mt-2 hover:bg-[#6e59a5] hover:cursor-pointer"
+            >
+              Buy Now
+            </button>
+          </li>
+        </ul>
       </div>
     </nav>
+
+    <script src="app.js"></script>
   </body>
 </html>
