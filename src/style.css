@@ -2,6 +2,7 @@
 
 @theme {
     --animate-wiggle: wiggle 2.5s ease-in-out infinite;
+    
 
     @keyframes wiggle {
 
