@@ -19,3 +19,37 @@ togglemenu.addEventListener("click",()=>{
 
 
 })
+
+//userreview------------------------------------------------------------------------------------
+let index = 0;
+const reviews = document.querySelectorAll('#userReviewCardContainer .review');
+
+setInterval(() => {
+  reviews.forEach((card, i) => {
+    if (i === index) {
+      card.style.opacity = '1';
+      card.style.transform = 'translateX(0)';
+    } else {
+      card.style.opacity = '0';
+      card.style.transform = 'translateX(-100%)';
+    }
+  });
+  index = (index + 1) % reviews.length;
+}, 5000);
+
+
+
+//monlthy and annual price btn 
+
+const monlthlyprice=document.querySelector("#monthlyprice")
+const annualprice=document.querySelector("#annualprice")
+const price=document.querySelectorAll("#price button")
+
+price.forEach((btn)=>{
+  btn.addEventListener("click",()=>{
+    // let seletedbtnId=btn.getAttribute("id")
+    price.forEach((b) => b.classList.remove("bg-secondary"));
+     btn.classList.add("bg-secondary")
+// console.log()
+})
+})

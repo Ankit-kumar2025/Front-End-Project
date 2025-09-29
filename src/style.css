@@ -1,8 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-    --animate-wiggle: wiggle 2.5s ease-in-out infinite;
-    
+    --animate-wiggle: wiggle  ease-in-out infinite;
 
     @keyframes wiggle {
 
@@ -15,5 +14,20 @@
             transform: translateY(-10px);
         }
     }
-    --color-primary:#D1D5DB
+    --color-primary:#D1D5DB;
+    --color-secondary:#6e59a5;
+    --color-btnbg:#6e59a5;
+}
+
+@theme {
+  --animate-moveleft: moveleft 1s ease-out;
+
+  @keyframes moveleft {
+    0% {
+      transform: translateX(0%);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
 }
