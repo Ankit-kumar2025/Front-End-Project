@@ -12,11 +12,13 @@
 
 <!-- <body class="bg-[black] sm:bg-[url('/2.jpg')] bg-contain  "> -->
 
-<body class="bg-black sm:bg-[url('/.jpg')] bg-contain  ">
+<body class="min-h-screen bg-gradient-to-r from-[#0A0A0B] via-[#12091A] to-[#0A0A0B]">
+
+
 
   <!--=================================Nav Bar==================================== -->
 
-  <nav class="py-[24px] sticky top-0 z-30  ">
+  <nav class="py-[24px] sticky top-0 z-30  bg-gradient-to-r from-[#0A0A0B] via-[#12091A] to-[#0A0A0B] border-b border-white/10">
     <div
       class=" navContainer  sm:mx-[55.5px] md:mx-[121.5px] lg:mx-[25.5px] px-[16px] flex lg:items-start justify-between sticky sm:top-20">
       <div class="logo flex text-2xl text-white font-bold">
@@ -24,11 +26,11 @@
         <span class="text-[#9B87F5]">Flow</span>
       </div>
       <ul class="hidden lg:flex text-1xl text-[#D1D5DB] gap-x-8 flex-none">
-        <li class="hover:text-white"><a href="">Features</a></li>
-        <li class="hover:text-white"><a href="">How it works</a></li>
-        <li class="hover:text-white"><a href="">Testimonials</a></li>
-        <li class="hover:text-white"><a href="">Pricing</a></li>
-        <li class="hover:text-white"><a href="">FAQ</a></li>
+        <li class="hover:text-white"><a href="#features">Features</a></li>
+        <li class="hover:text-white"><a href="#howitworks">How it works</a></li>
+        <li class="hover:text-white"><a href="#userreviewsection">Testimonials</a></li>
+        <li class="hover:text-white"><a href="#pricing">Pricing</a></li>
+        <li class="hover:text-white"><a href="#faq">FAQ</a></li>
       </ul>
       <div class="navBtn hidden text-sm flex-none lg:flex gap-2">
         <button class="hover:bg-[#242124] hover:rounded-2xl py-3 px-4 text-[#D1D5DB]  hover:cursor-pointer">
@@ -69,8 +71,8 @@
   </nav>
 
   <!-- ==============================================hero section ============================== -->
-  <section>
-    <div id="sectionContainer"
+  <section class="mt-6">
+    <div id="sectionContainer "
       class="border-  px-4 border-amber-600 text-[#D1D5DB] lg:flex items-center justify-center lg:mx-[25.5px] md:mx-[121.5px]  sm:mx-[55.5px] pb-20">
       <div id="leftsection" class="flex-1/2 border-">
         <div
@@ -163,8 +165,8 @@
   <!-- ================================================================section features============================================= -->
   <!-- ================================================================section features============================================= -->
 
-  <section id="features" class=" sm:py-[64px]">
-    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[96px] border- border-red-600  px-4">
+  <section id="features" class=" sm:py-[36px]">
+    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[66px] border- border-red-600  px-4">
       <h2 class="font-bold text-4xl mb-4 text-[#6e59a5] ">Powerful Features</h2>
       <p class="text-base border- ">CryptoFlow gives you the edge with advanced tools designed for both beginners and
         professional traders.</p>
@@ -234,8 +236,8 @@
   <!-- ================================how it works section================================================ -->
   <!-- ================================how it works section================================================ -->
 
-  <section class="sm:py-[96px]">
-    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[96px]  px-4  border- border-red-600 ">
+  <section id="howitworks" class=" sm:py-[36px]">
+    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[66px]  px-4   border-red-600  py-6 ">
       <h2 class="font-bold text-4xl mb-4 text-[#6e59a5]  ">How It Works</h2>
       <p class="text-base font-bold ">Getting started with CryptoFlow is easy. Follow these simple steps to begin your
         crypto journey.</p>
@@ -287,8 +289,8 @@
 
 
 
-  <section id="userreviewsection" class="sm:py-[96px] mx-[22.5px] my-8   sm:p-4 border- border-red-700 sm:my-4 ">
-    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[96px] border- border-red-600 py-4 px-4">
+  <section id="userreviewsection" class="sm:py-[96px] mx-[22.5px] my-4   sm:p-4 border- border-red-700 sm:my-4 ">
+    <div class="text-center   mx-auto max-w-2xl text-primary  sm:py-[46px] border- border-red-600 py-4 px-4">
       <h2 class="font-bold text-4xl mb-4 text-[#6e59a5] ">What Our Users Say</h2>
       <p class="text-base border- ">Join thousands of satisfied traders who have transformed their trading experience
         with CryptoFlow.</p>
@@ -482,7 +484,7 @@
         <div class="p-8 border-">
           <h3 class="text-2xl font-semibold mb-2 text-white">Pro</h3>
           <div class="mb-4">
-            <span class="text-3xl md:text-4xl font-bold text-white">$19</span><span>/month</span>
+            <span id="p1" class="text-3xl md:text-4xl font-bold text-white">$19</span><span>/month</span>
           </div>
           <p class="mb-6">Designed for active traders seeking advanced tools.</p>
           <button
@@ -506,7 +508,7 @@
       <div class="p-8 border-1 rounded-xl">
         <h3 class="text-2xl font-semibold mb-2 text-white">Enterprise</h3>
         <div class="mb-4">
-          <span class="text-3xl md:text-4xl font-bold text-white">$49</span><span>/month</span>
+          <span id="p2" class="text-3xl md:text-4xl font-bold text-white">$49</span><span>/month</span>
         </div>
         <p class="mb-6">Comprehensive solution for professional traders.</p>
         <button
@@ -534,7 +536,7 @@
 
   <!-- ============================FAQs Section========================================================= -->
 
-  <section class="py-[96px] mx-auto px-4 border- border-red-800">
+  <section id="faq" class="py-[96px] mx-auto px-4 border- border-red-800">
     <div class="text-center mb-16">
       <h2 class="text-3xl md:text-4xl font-bold mb-4 text-secondary">Frequently Asked Questions</h2>
       <p class="max-w-2xl mx-auto text-primary">Got questions about CryptoFlow? We've got answers. If you don't see what

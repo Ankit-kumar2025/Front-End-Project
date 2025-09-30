@@ -44,12 +44,24 @@ setInterval(() => {
 const monlthlyprice=document.querySelector("#monthlyprice")
 const annualprice=document.querySelector("#annualprice")
 const price=document.querySelectorAll("#price button")
+const p1=document.querySelector("#p1")
+const p2=document.querySelector("#p2")
 
 price.forEach((btn)=>{
   btn.addEventListener("click",()=>{
     // let seletedbtnId=btn.getAttribute("id")
     price.forEach((b) => b.classList.remove("bg-secondary"));
      btn.classList.add("bg-secondary")
+     if(btn.getAttribute("id")=="annualprice"){
+      p1.innerText="$15"
+      p2.innerText="$39"
+      
+}
+else{
+  p1.innerText="$19"
+      p2.innerText="$49"
+
+}
 // console.log()
 })
 })
