@@ -53,3 +53,15 @@ price.forEach((btn)=>{
 // console.log()
 })
 })
+
+
+
+// faq btn
+const faqbtn = document.querySelectorAll("#faqcontainer button");
+
+faqbtn.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const answer = btn.nextElementSibling; // select the <p> after button
+    answer.classList.toggle("hidden");     // toggle hidden class
+  });
+});
